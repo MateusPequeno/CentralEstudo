@@ -1,0 +1,1 @@
+window.CENTRAL_SUPABASE={url:'https://ceegufdcsqcchctshkal.supabase.co',publishableKey:'sb_publishable_Uw3xOylmOTEDTYMweJpVaQ_JlcajGNH'};
