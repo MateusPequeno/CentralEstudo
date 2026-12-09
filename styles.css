@@ -10,3 +10,5 @@
 .cloud-backdrop{position:fixed;inset:0;background:#11182799;z-index:20;display:grid;place-items:center;padding:18px}.cloud-backdrop[hidden]{display:none}.cloud-dialog{width:min(460px,100%);padding:26px}.cloud-dialog h2{margin:0 0 10px;font:700 20px Manrope,sans-serif}.cloud-dialog p{font-size:13px;line-height:1.55;color:#778196}.cloud-choice{display:flex;flex-direction:column;gap:9px;margin-top:14px}.cloud-dialog #cloud-status{margin-top:12px;min-height:18px}.cloud-dialog #cloud-login{margin-top:18px}
 
 .cycle-edit-row{display:flex;align-items:center;gap:8px;margin:7px 0}.cycle-edit-row input{flex:1;min-width:0;border:1px solid var(--line);border-radius:7px;padding:7px 9px;font-size:11px}.cycle-edit-row span{font-size:10px;color:var(--mint);min-width:34px}
+
+.session-actions{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.session-actions #quick-save-cycle{background:#dceeff;color:#155a91;border:1px solid #bddcf5}.session-actions #quick-save-cycle:hover{background:#c8e3fb}
